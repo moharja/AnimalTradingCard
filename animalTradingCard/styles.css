@@ -1,0 +1,50 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(233, 236, 249) 5px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.20);
+}
+
+img {
+    width: 300px;
+    border-radius: 14px;
+    margin-top: 20px;
+}
+
+.card {
+    width: 340px;
+    padding: 10px;
+}
+
+.content {
+    width: 260px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    border: solid rgb(231, 231, 231) 2px;
+    border-radius: 14px;
+    margin-top: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0px;
+}
+
+li span {
+    font-weight: bold;
+}
+
+.interesting-fact {
+    font-style: italic;
+
+}
+.card-title{
+    font-weight: bold;
+    padding: 6px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
